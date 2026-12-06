@@ -1,0 +1,15 @@
+# formats
+*.mp4
+*.mp3
+*.exe
+*.img
+*.png
+# directories
+RFSs/
+.ipynb_checkpoints/
+.idea/
+**/data/
+CodingSkill/
+maktab_kernel/
+Datasets/
+__pycache__/
